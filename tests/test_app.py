@@ -32,4 +32,4 @@ def test_tickets(client):
 def test_sobre(client):
     resp = client.get("/sobre")
     assert resp.status_code == 200
-    assert resp.get_json() == {"nome": "OpsTrack API", "versao": "0.2.0"}
+    assert resp.get_json() == {"nome": "OpsTrack API", "versao": "1.0.0"}
