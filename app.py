@@ -26,7 +26,7 @@ def tickets():
 
 @app.route("/sobre")
 def sobre():
-    return {"nome": "OpsTrack API", "versao": "0.1.0"}
+    return {"nome": "OpsTrack API", "versao": "0.2.0"}
 
 
 if __name__ == "__main__":
